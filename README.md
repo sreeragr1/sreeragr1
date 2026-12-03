@@ -1,154 +1,132 @@
-<!-- Animated gradient wave banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00F7FF&height=200&section=header&text=Sreerag%20R&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%2B%20Backend%20Engineer%20%7C%20SDE%20Aspirant&descAlignY=58&descSize=18" />
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Final+Year+CSE+(CPS)+%40+VIT+Chennai;Building+Event-Driven+Serverless+Systems+on+AWS;Infrastructure-as-Code+%7C+AWS+CDK;AWS+Certified+Cloud+Practitioner+%E2%98%81%EF%B8%8F;Open+to+SDE+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+<img src="./assets/header.svg" width="100%" alt="Sreerag R, AI Engineer: GenAI and RAG, Computer Vision, AWS" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sreeragr1&label=Profile%20Views&color=00F7FF&style=for-the-badge" alt="profile views" />
-  <a href="https://www.linkedin.com/in/sreerag-r-617205276"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sreeragr059@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-success?style=for-the-badge&logo=briefcase&logoColor=white" />
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS%20Certified%20Cloud%20Practitioner-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/CGPA-8.10-blueviolet?style=flat-square" />
-  <img src="https://img.shields.io/badge/Grad%20Year-2027-blue?style=flat-square" />
-</p>
+<a href="https://www.linkedin.com/in/sreerag-r-617205276"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sreeragr059@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/sreeragr1/studymate-rag"><img src="https://img.shields.io/badge/Featured-StudyMate_RAG-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="StudyMate RAG"/></a>
+<img src="https://komarev.com/ghpvc/?username=sreeragr1&label=PROFILE%20VIEWS&color=14b8a6&style=for-the-badge" alt="Profile views"/>
 
----
+<img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"/>
+<img src="https://img.shields.io/badge/Oracle_Certified-Agentic_AI_Foundations-C74634?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Agentic AI Foundations Associate"/>
+<img src="https://img.shields.io/badge/CGPA-8.10-8B5CF6?style=flat-square" alt="CGPA 8.10"/>
+<img src="https://img.shields.io/badge/Class_of-2027-3B82F6?style=flat-square" alt="Class of 2027"/>
 
-### 🚀 About Me
+</div>
 
-```yaml
-role: "Final-year B.Tech CSE (Cyber Physical Systems) student"
-university: "VIT Chennai"
-focus:
-  - "Event-driven, fault-tolerant backend systems"
-  - "Cloud-native infrastructure on AWS"
-  - "Infrastructure-as-Code (AWS CDK)"
-  - "Scalable REST APIs & React.js applications"
-currently: "Sharpening DSA + System Design, prepping for SDE placements"
-fun_fact: "I like turning cold-start latency into a personal enemy"
-```
+<br/>
 
----
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami prints Sreerag R, final-year B.Tech CSE at VIT Chennai; focus is GenAI and RAG apps, computer vision and ML on AWS; certifications are AWS Cloud Practitioner and Oracle Agentic AI Foundations" />
 
-### 🛠️ Tech Stack
+## 🧠 About me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,linux,nodejs,express,react,html,css,bootstrap,java,python,cpp,c,ts,js,mysql,postgres&theme=dark" />
-</p>
+- 🎓 Final-year **B.Tech CSE (Cyber Physical Systems)** at **VIT Chennai**, graduating 2027
+- 🤖 I build **GenAI apps that don't make things up**: RAG pipelines with page-level citations and guardrails that refuse when the answer isn't in the data
+- 👁️ I work on **computer vision and ML**, from real-time fatigue detection to Parkinson's screening from spiral drawings
+- ☁️ I ship AI with **FastAPI, Docker and AWS** (Lambda, S3, DynamoDB, SQS, IAM, CDK)
+- 🏋️ Away from the keyboard: weightlifting, with 2nd place in VIT Chennai's bench press competition
 
-<details>
-<summary><b>📦 Detailed breakdown</b></summary>
-<br>
+## 🛠️ Tech stack
 
-| Category | Skills |
-|---|---|
-| ☁️ **Cloud & DevOps** | AWS (Lambda, S3, API Gateway, DynamoDB, SQS, SNS, CloudFront, Rekognition, IAM), AWS CDK, Docker, Git, Linux |
-| 🌐 **Web & Backend** | REST APIs, Node.js, Express.js, React.js, HTML5, CSS3, Bootstrap |
-| 💻 **Languages** | Java, Python, C++, C, TypeScript/JavaScript, SQL |
-| 🧠 **Fundamentals** | DSA, OOP, DBMS, Operating Systems, System Design, SDLC, Agile/Scrum |
+<div align="center">
 
-</details>
+**Languages and AI**<br/>
+<img src="https://skillicons.dev/icons?i=py,java,c,cpp,sklearn,opencv,fastapi&perline=7" alt="Python, Java, C, C++, scikit-learn, OpenCV, FastAPI"/>
 
----
+**Cloud, data and tools**<br/>
+<img src="https://skillicons.dev/icons?i=aws,dynamodb,docker,githubactions,git,linux,mysql,postgres,postman&perline=9" alt="AWS, DynamoDB, Docker, GitHub Actions, Git, Linux, MySQL, PostgreSQL, Postman"/>
 
-### 🔥 Featured Projects
+<br/>
+
+<img src="https://img.shields.io/badge/RAG-161b22?style=flat-square" alt="RAG"/>
+<img src="https://img.shields.io/badge/FAISS-161b22?style=flat-square" alt="FAISS"/>
+<img src="https://img.shields.io/badge/sentence--transformers-161b22?style=flat-square" alt="sentence-transformers"/>
+<img src="https://img.shields.io/badge/Gemini_API-161b22?style=flat-square" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-161b22?style=flat-square" alt="Prompt engineering"/>
+<img src="https://img.shields.io/badge/Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+
+</div>
+
+## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🖼️ Serverless Image Recognition & Tagging Pipeline
-`AWS` `TypeScript` `CDK`
+### 📚 [StudyMate: RAG course assistant](https://github.com/sreeragr1/studymate-rag)
 
-Event-driven, fault-tolerant pipeline using **Lambda, S3, SQS (+DLQ), DynamoDB, SNS & API Gateway** — fully provisioned as Infrastructure-as-Code via **AWS CDK**. Integrated **AWS Rekognition** for auto-tagging & content moderation, with a DynamoDB GSI for sub-second label search.
+<code>Python</code> <code>FastAPI</code> <code>FAISS</code> <code>Gemini API</code> <code>Streamlit</code>
+
+Ask questions about your course PDFs and get answers **with page-level citations**. A similarity-threshold **guardrail refuses out-of-scope questions** without calling the LLM, and a built-in checker compares assignments with embeddings plus 5-gram overlap.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔗 Serverless URL Shortener
-`AWS Lambda` `DynamoDB` `CloudFront`
+### 🧠 NeuroTrace: Parkinson's screening
 
-Production-style, horizontally scalable URL shortener built on **Lambda, API Gateway, DynamoDB, S3 & CloudFront**, engineered for high-throughput reads/writes with minimal cold-start latency.
+<code>Python</code> <code>CNN</code> <code>FastAPI</code> <code>Gemini API</code>
+
+A tablet spiral test read two ways: a **CNN on the drawing** and a **classifier on pen movement**, fused into one screening score. I built the app, the fusion and a **Gemini explanation layer** that can't change the result. Team capstone of 3.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 😴 AI-Based Driver Drowsiness Detection
-`Python` `OpenCV` `Deep Learning`
+### 😴 Driver drowsiness detection
 
-Real-time computer vision system using **EAR/MAR facial landmark analysis** — **94% detection accuracy** — with an optimized low-latency inference pipeline and a live **Streamlit** dashboard for alerts.
+<code>Python</code> <code>OpenCV</code> <code>Streamlit</code>
+
+Real-time computer vision that tracks facial landmarks, computes **eye and mouth aspect ratios**, and raises audio and visual alerts for eye closure and yawning, with a live **Streamlit** dashboard.
 
 </td>
 <td width="50%" valign="top">
 
-#### 💼 Personal Portfolio Website
-`React.js` `JavaScript` `REST APIs`
+### 🛡️ Cloud threat detection & auto-response
 
-Fully responsive portfolio built with reusable **React.js** components and modern front-end architecture, optimized for fast page loads and smooth navigation.
+<code>Python</code> <code>boto3</code> <code>EventBridge</code> <code>Lambda</code> <code>AWS CDK</code>
+
+A **detect → decide → act** loop on AWS: GuardDuty findings are triaged by a Lambda, mapped to MITRE ATT&CK, and handled by **automated playbooks** with dry-run mode and idempotent actions, tested in CI.
 
 </td>
 </tr>
 </table>
 
-<p align="center"><i>⭐ Star a repo above if you find it useful — pin your real repo links here once pushed!</i></p>
+## 📈 GitHub activity
 
----
+<div align="center">
 
-### 📊 GitHub Analytics
+<img src="https://streak-stats.demolab.com?user=sreeragr1&hide_border=true&background=0D1117&ring=14B8A6&fire=8B5CF6&currStreakLabel=5EEAD4&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&stroke=30363D" width="80%" alt="GitHub streak stats"/>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sreeragr1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreeragr1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</p>
+<br/><br/>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sreeragr1&theme=tokyonight&hide_border=true&background=0D1117" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sreeragr1/sreeragr1/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sreeragr1/sreeragr1/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/sreeragr1/sreeragr1/output/github-snake-dark.svg" width="100%" />
+</picture>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sreeragr1&theme=tokyo-night&hide_border=true&bg_color=0D1117" />
-</p>
+</div>
 
----
+## 🏅 Certifications
 
-### 🏆 GitHub Trophies
+| | Certification | Issuer | Year |
+|:-:|---|---|:-:|
+| ☁️ | **AWS Certified Cloud Practitioner (CLF-C02)** | Amazon Web Services | 2026 |
+| 🤖 | **Oracle Agentic AI Foundations Associate** | Oracle University | 2026 |
+| 💻 | Spoken Tutorial: C, C++ and Python | IIT Bombay | 2024 |
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sreeragr1&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+## 📫 Let's connect
 
----
+<div align="center">
 
-### 🐍 Contribution Snake
+I'm looking for **AI Engineer** roles where I can build GenAI and ML systems that ship.<br/>
+Reach me on [LinkedIn](https://www.linkedin.com/in/sreerag-r-617205276) or at **sreeragr059@gmail.com**.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sreeragr1/sreeragr1/output/github-contribution-grid-snake.svg" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14b8a6,100:8b5cf6&height=120&section=footer" width="100%" alt=""/>
 
----
-
-### 🏅 Achievements & Certifications
-
-- 🥇 **AWS Certified Cloud Practitioner (CLF-C02)** — 2026
-- 📜 IIT Bombay Spoken Tutorial Project — C, C++, Python — 2024
-- 🎨 Figma UI/UX Design Hackathon participant — 2024
-- 🏆 Organized multiple sporting events, VIT Chennai Sports Club — 2023
-
----
-
-### 📫 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sreerag-r-617205276"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sreeragr059@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:2C5364,100:0F2027&height=120&section=footer" />
+</div>
